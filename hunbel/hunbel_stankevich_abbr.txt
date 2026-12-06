@@ -1,0 +1,140 @@
+áll
+	állattan ‒ заалогія
+állítm
+	állítmányként ‒ выказнік
+anat
+	anatómia ‒ анатомія
+ásv
+	ásványtan ‒ мінералогія
+átv
+	átvitt jelentésben ‒ у пераносным значэнні
+biz
+	bizalmas ‒ размоўнае слова
+csill
+	csillagászat ‒ астраномія
+dipl
+	diplomácia ‒ дыпламатыя
+durva
+	durva kifejezés ‒ грубы выраз
+e
+	egyes szám ‒ адзіночны лік
+ép
+	építészet ‒ архітэктура
+fényk
+	fényképészet ‒ фатаграфія
+film
+	film ‒ фільм
+fiz
+	fizika ‒ фізіка
+fn
+	főnév ‒ назоўнік
+földr
+	földrajz ‒ геаграфія
+gk
+	gépkocsi ‒ аўтамабільная справа
+gyűjt
+	gyűjtőnév ‒ зборны назоўнік
+h
+	hímnem ‒ мужчынскі род
+hajó
+	hajózás ‒ суднаходства
+hat
+	határozószó ‒ прыслоўе
+hiv
+	hivatalos kifejezés ‒ афіцыяльны выраз
+inf
+	informatika ‒ інфарматыка
+ir
+	irodalomtudomány ‒ літаратуразнаўства
+isk
+	iskolai kifejezés ‒ школьны выраз
+jelző
+	jelzői használat ‒ ужываецца як азначэнне
+jog
+	jogtudomány ‒ юрыспрудэнцыя
+kártya
+	kártyaműszó ‒ тэрмін картачнай гульні
+kat
+	katonai műszó ‒ ваенны тэрмін
+ker
+	kereskedelem ‒ гандаль
+költ
+	költői kifejezés ‒ паэтычны выраз
+közg
+	közgazdaságtan ‒ эканоміка
+mat
+	matematika ‒ матэматыка
+mezőg
+	mezőgazdaság ‒ сельская гаспадарка
+mit
+	mitológia ‒ міфалогія
+mozi
+	mozi, filmművészet ‒ кіно
+műsz
+	műszaki tudományok ‒ тэхніка
+n
+	nőnem ‒ жаночы род
+nép
+	népies köznyelvi kifejezés ‒ прастамоўе
+népk
+	népköltészet ‒ народная паэзія
+népr
+	néprajz ‒ фальклор
+növ
+	növénytan ‒ батаніка
+nr
+	nem ragozható ‒ нескланяльнае слова
+nu
+	névutó ‒ паслялог
+nyomd
+	nyomdászat ‒ друкарня
+nyt
+	nyelvészet ‒ мовазнаўства
+orv
+	orvostudomány ‒ медыцына
+pej
+	pejoratív jelentésű ‒ неадабральнае
+pl
+	például ‒ напрыклад
+pol
+	politika ‒ палітыка
+rádió
+	rádiózás ‒ радыё
+rég
+	régies kifejezés ‒ састарэлае слова
+rep
+	repülés ‒ авіяцыя
+s
+	semlegesnem ‒ ніякі род
+sakk
+	sakk ‒ шахматы
+sp
+	sport ‒ спорт
+szính
+	színház ‒ тэатр
+szt
+	személytelen ‒ безасабовы
+táj
+	tájnyelvi kifejezés ‒ дыялектнае слова
+tb
+	többes szám ‒ множны лік
+tört
+	történelem ‒ гісторыя
+tv
+	televízió ‒ тэлебачанне
+űrh
+	űrhajózás ‒ касманаўтыка
+vál
+	választékos ‒ высокага стылю
+vall
+	vallás ‒ рэлігія
+vasút
+	vasút ‒ чыгунка
+vegy
+	vegyészet ‒ хімія
+vill
+	villamosság ‒ электратэхніка
+vt
+	tárgyas ige ‒ пераходны дзеяслоў
+zene
+	zene ‒ музыка
